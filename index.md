@@ -7,9 +7,9 @@ layout: home
 
 ## Mission prayer
 
-This week we pray for [Zambia](/prayer/notes/zambia.html).
+This week we pray for [Ghana](/prayer/notes/ghana.html).
 
-We last prayed for [Nepal](/prayer/notes/nepal.html).
+We last prayed for [Zambia](/prayer/notes/zambia.html).
 
 ## Prayer App
 
