@@ -47,7 +47,7 @@ Chad
 [China](http://kyk.kiekies.net/?src=https://ccwaterkloof.github.io/prayer/slides/china.md)  
 [Colombia](/prayer/notes/colombia.html)  
 [Comoros](http://kyk.kiekies.net/?src=https://ccwaterkloof.github.io/prayer/slides/comoros.md)  
-Congo  
+[Congo](/prayer/notes/congo.html)  
 [Costa Rica](/prayer/notes/costa-rica.html)  
 Côte d'Ivoire  
 [Croatia](http://kyk.kiekies.net/?src=https://ccwaterkloof.github.io/prayer/slides/croatia.md)  
