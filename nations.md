@@ -160,6 +160,7 @@ Mauritania
 
 ## N
 
+[Namibia](/prayer/notes/namibia.html)  
 [Nepal](/prayer/notes/nepal.html)  
 [Netherlands](/prayer/notes/netherlands.html)  
 [New Zealand](/prayer/notes/new-zealand.html)  
